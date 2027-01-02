@@ -1,0 +1,1102 @@
+{
+  "generated_at": "2027-01-02T09:23:21+00:00",
+  "sync": {
+    "schedule": "every 5 minutes (GitHub Actions cron)",
+    "interval_minutes": 5,
+    "source": "https://event-master-cg4.pages.dev/master_sports.json",
+    "source_last_updated": "03:20:15 PM 02-01-2027",
+    "source_events_loaded": 95,
+    "timezone": "UTC+6 (Bangladesh time)",
+    "note": "GitHub may delay scheduled runs by a few minutes at busy times."
+  },
+  "settings": {
+    "fcm_topic": "match_alerts",
+    "send_before_start_minutes": 1,
+    "preview_horizon_hours": 72
+  },
+  "summary": {
+    "upcoming_notifications": 32,
+    "upcoming_matches": 70,
+    "next_notification_at_local": "2027-01-02 05:29 PM"
+  },
+  "upcoming_notifications": [
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 05:29 PM",
+      "match_start_local": "2027-01-02 05:30 PM",
+      "send_at_utc": "2027-01-02T11:29:00+00:00",
+      "match_start_utc": "2027-01-02T11:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Cagliari vs Genoa",
+        "body": "Serie A · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_21fe1a8dfd29",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Cagliari",
+          "team2": "Genoa",
+          "hot": false,
+          "display": "⚽ Cagliari vs Genoa · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 06:29 PM",
+      "match_start_local": "2027-01-02 06:30 PM",
+      "send_at_utc": "2027-01-02T12:29:00+00:00",
+      "match_start_utc": "2027-01-02T12:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Brighton & Hove Albion vs Manchester United",
+        "body": "Premier League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_8a00576345e6",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Brighton & Hove Albion",
+          "team2": "Manchester United",
+          "hot": false,
+          "display": "⚽ Brighton & Hove Albion vs Manchester United · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 06:59 PM",
+      "match_start_local": "2027-01-02 07:00 PM",
+      "send_at_utc": "2027-01-02T12:59:00+00:00",
+      "match_start_utc": "2027-01-02T13:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Rayo Vallecano vs Atlético Madrid · LaLiga\n⚽ Eibar vs Real Sociedad B · LaLiga 2"
+      },
+      "matches": [
+        {
+          "id": "evt_f33f9a855cdc",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Rayo Vallecano",
+          "team2": "Atlético Madrid",
+          "hot": false,
+          "display": "⚽ Rayo Vallecano vs Atlético Madrid · LaLiga"
+        },
+        {
+          "id": "evt_bb300e08c902",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Eibar",
+          "team2": "Real Sociedad B",
+          "hot": false,
+          "display": "⚽ Eibar vs Real Sociedad B · LaLiga 2"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 07:29 PM",
+      "match_start_local": "2027-01-02 07:30 PM",
+      "send_at_utc": "2027-01-02T13:29:00+00:00",
+      "match_start_utc": "2027-01-02T13:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Al Faisaly vs Al-Riyadh",
+        "body": "Saudi Pro League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_500d45a1b76b",
+          "sport": "Football",
+          "league": "Saudi Pro League",
+          "team1": "Al Faisaly",
+          "team2": "Al-Riyadh",
+          "hot": false,
+          "display": "⚽ Al Faisaly vs Al-Riyadh · Saudi Pro League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 07:59 PM",
+      "match_start_local": "2027-01-02 08:00 PM",
+      "send_at_utc": "2027-01-02T13:59:00+00:00",
+      "match_start_utc": "2027-01-02T14:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Fiorentina vs Lazio · Serie A\n⚽ Torino vs Venezia · Serie A"
+      },
+      "matches": [
+        {
+          "id": "evt_72c34f73526a",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Fiorentina",
+          "team2": "Lazio",
+          "hot": false,
+          "display": "⚽ Fiorentina vs Lazio · Serie A"
+        },
+        {
+          "id": "evt_44599cef03af",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Torino",
+          "team2": "Venezia",
+          "hot": false,
+          "display": "⚽ Torino vs Venezia · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 08:54 PM",
+      "match_start_local": "2027-01-02 08:55 PM",
+      "send_at_utc": "2027-01-02T14:54:00+00:00",
+      "match_start_utc": "2027-01-02T14:55:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Diriyah vs Al-Shabab",
+        "body": "Saudi Pro League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_4330824ab661",
+          "sport": "Football",
+          "league": "Saudi Pro League",
+          "team1": "Diriyah",
+          "team2": "Al-Shabab",
+          "hot": false,
+          "display": "⚽ Diriyah vs Al-Shabab · Saudi Pro League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 08:59 PM",
+      "match_start_local": "2027-01-02 09:00 PM",
+      "send_at_utc": "2027-01-02T14:59:00+00:00",
+      "match_start_utc": "2027-01-02T15:00:00+00:00",
+      "match_count": 5,
+      "notification": {
+        "title": "⏰ 5 matches starting soon",
+        "body": "⚽ Arsenal vs Ipswich Town · Premier League\n⚽ Brentford vs Crystal Palace · Premier League\n⚽ Liverpool FC vs Coventry City · Premier League\n⚽ Nottingham Forest vs Fulham · Premier League\n⚽ Sunderland vs Hull City · Premier League"
+      },
+      "matches": [
+        {
+          "id": "evt_cbdb42378ed8",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Arsenal",
+          "team2": "Ipswich Town",
+          "hot": false,
+          "display": "⚽ Arsenal vs Ipswich Town · Premier League"
+        },
+        {
+          "id": "evt_453d2cdb94e6",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Brentford",
+          "team2": "Crystal Palace",
+          "hot": false,
+          "display": "⚽ Brentford vs Crystal Palace · Premier League"
+        },
+        {
+          "id": "evt_bfd7d850ceb3",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Liverpool FC",
+          "team2": "Coventry City",
+          "hot": false,
+          "display": "⚽ Liverpool FC vs Coventry City · Premier League"
+        },
+        {
+          "id": "evt_dd07f3da0196",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Nottingham Forest",
+          "team2": "Fulham",
+          "hot": false,
+          "display": "⚽ Nottingham Forest vs Fulham · Premier League"
+        },
+        {
+          "id": "evt_9b5b894c5ffb",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Sunderland",
+          "team2": "Hull City",
+          "hot": false,
+          "display": "⚽ Sunderland vs Hull City · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 09:14 PM",
+      "match_start_local": "2027-01-02 09:15 PM",
+      "send_at_utc": "2027-01-02T15:14:00+00:00",
+      "match_start_utc": "2027-01-02T15:15:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Levante UD vs Valencia · LaLiga\n⚽ Girona FC vs CE Sabadell · LaLiga 2"
+      },
+      "matches": [
+        {
+          "id": "evt_59e5fbebb04c",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Levante UD",
+          "team2": "Valencia",
+          "hot": false,
+          "display": "⚽ Levante UD vs Valencia · LaLiga"
+        },
+        {
+          "id": "evt_2c7858487130",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Girona FC",
+          "team2": "CE Sabadell",
+          "hot": false,
+          "display": "⚽ Girona FC vs CE Sabadell · LaLiga 2"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 09:59 PM",
+      "match_start_local": "2027-01-02 10:00 PM",
+      "send_at_utc": "2027-01-02T15:59:00+00:00",
+      "match_start_utc": "2027-01-02T16:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "⚽ Stade Brestois vs Olympique de Marseille · Ligue 1\n🏒 Norway U20 vs Germany U20 · World Junior Ice Hockey Championships"
+      },
+      "matches": [
+        {
+          "id": "evt_82fb69a30c29",
+          "sport": "Football",
+          "league": "Ligue 1",
+          "team1": "Stade Brestois",
+          "team2": "Olympique de Marseille",
+          "hot": false,
+          "display": "⚽ Stade Brestois vs Olympique de Marseille · Ligue 1"
+        },
+        {
+          "id": "evt_8fa601fecc1c",
+          "sport": "Hockey",
+          "league": "World Junior Ice Hockey Championships",
+          "team1": "Norway U20",
+          "team2": "Germany U20",
+          "hot": false,
+          "display": "🏒 Norway U20 vs Germany U20 · World Junior Ice Hockey Championships"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 10:29 PM",
+      "match_start_local": "2027-01-02 10:30 PM",
+      "send_at_utc": "2027-01-02T16:29:00+00:00",
+      "match_start_utc": "2027-01-02T16:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Al-Qadsiah vs Al-Khaleej",
+        "body": "Saudi Pro League · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_ca73aa180c12",
+          "sport": "Football",
+          "league": "Saudi Pro League",
+          "team1": "Al-Qadsiah",
+          "team2": "Al-Khaleej",
+          "hot": false,
+          "display": "⚽ Al-Qadsiah vs Al-Khaleej · Saudi Pro League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 10:59 PM",
+      "match_start_local": "2027-01-02 11:00 PM",
+      "send_at_utc": "2027-01-02T16:59:00+00:00",
+      "match_start_utc": "2027-01-02T17:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "🏈 Wisconsin Badgers vs Oklahoma Sooners · NCAA Division FBS\n⚽ AS Roma vs Frosinone · Serie A"
+      },
+      "matches": [
+        {
+          "id": "evt_3a027f9dd3e2",
+          "sport": "American football",
+          "league": "NCAA Division FBS",
+          "team1": "Wisconsin Badgers",
+          "team2": "Oklahoma Sooners",
+          "hot": false,
+          "display": "🏈 Wisconsin Badgers vs Oklahoma Sooners · NCAA Division FBS"
+        },
+        {
+          "id": "evt_22fee09d6c02",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "AS Roma",
+          "team2": "Frosinone",
+          "hot": false,
+          "display": "⚽ AS Roma vs Frosinone · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 11:29 PM",
+      "match_start_local": "2027-01-02 11:30 PM",
+      "send_at_utc": "2027-01-02T17:29:00+00:00",
+      "match_start_utc": "2027-01-02T17:30:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Real Sociedad vs Osasuna · LaLiga\n⚽ Real Valladolid vs Burgos Club de Fútbol · LaLiga 2\n⚽ Bournemouth vs Aston Villa · Premier League"
+      },
+      "matches": [
+        {
+          "id": "evt_ca816a1604d6",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Real Sociedad",
+          "team2": "Osasuna",
+          "hot": false,
+          "display": "⚽ Real Sociedad vs Osasuna · LaLiga"
+        },
+        {
+          "id": "evt_63abef43e817",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Real Valladolid",
+          "team2": "Burgos Club de Fútbol",
+          "hot": false,
+          "display": "⚽ Real Valladolid vs Burgos Club de Fútbol · LaLiga 2"
+        },
+        {
+          "id": "evt_9542774f5622",
+          "sport": "Football",
+          "league": "Premier League",
+          "team1": "Bournemouth",
+          "team2": "Aston Villa",
+          "hot": false,
+          "display": "⚽ Bournemouth vs Aston Villa · Premier League"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-02 11:59 PM",
+      "match_start_local": "2027-01-03 12:00 AM",
+      "send_at_utc": "2027-01-02T17:59:00+00:00",
+      "match_start_utc": "2027-01-02T18:00:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "🏀 Charlotte Hornets vs Cleveland Cavaliers · NBA\n🏒 Florida Panthers vs Montréal Canadiens · NHL\n🏒 Finland U20 vs Switzerland U20 · World Junior Ice Hockey Championships"
+      },
+      "matches": [
+        {
+          "id": "evt_ecf4c60f584b",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "Charlotte Hornets",
+          "team2": "Cleveland Cavaliers",
+          "hot": false,
+          "display": "🏀 Charlotte Hornets vs Cleveland Cavaliers · NBA"
+        },
+        {
+          "id": "evt_d563a5f9d0b5",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Florida Panthers",
+          "team2": "Montréal Canadiens",
+          "hot": false,
+          "display": "🏒 Florida Panthers vs Montréal Canadiens · NHL"
+        },
+        {
+          "id": "evt_184e92cb80b4",
+          "sport": "Hockey",
+          "league": "World Junior Ice Hockey Championships",
+          "team1": "Finland U20",
+          "team2": "Switzerland U20",
+          "hot": false,
+          "display": "🏒 Finland U20 vs Switzerland U20 · World Junior Ice Hockey Championships"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 01:44 AM",
+      "match_start_local": "2027-01-03 01:45 AM",
+      "send_at_utc": "2027-01-02T19:44:00+00:00",
+      "match_start_utc": "2027-01-02T19:45:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Monza vs AC Milan",
+        "body": "Serie A · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_33b5bc05bfd1",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Monza",
+          "team2": "AC Milan",
+          "hot": false,
+          "display": "⚽ Monza vs AC Milan · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 01:59 AM",
+      "match_start_local": "2027-01-03 02:00 AM",
+      "send_at_utc": "2027-01-02T19:59:00+00:00",
+      "match_start_utc": "2027-01-02T20:00:00+00:00",
+      "match_count": 5,
+      "notification": {
+        "title": "⏰ 5 matches starting soon",
+        "body": "⚽ Espanyol vs FC Barcelona · LaLiga\n⚽ Granada vs Almería · LaLiga 2\n⚽ AS Monaco vs OGC Nice · Ligue 1\n⚽ Toulouse vs Angers · Ligue 1\n⚽ Troyes vs Stade Rennais · Ligue 1"
+      },
+      "matches": [
+        {
+          "id": "evt_7c12ec2d37fa",
+          "sport": "Football",
+          "league": "LaLiga",
+          "team1": "Espanyol",
+          "team2": "FC Barcelona",
+          "hot": false,
+          "display": "⚽ Espanyol vs FC Barcelona · LaLiga"
+        },
+        {
+          "id": "evt_53b71984d29d",
+          "sport": "Football",
+          "league": "LaLiga 2",
+          "team1": "Granada",
+          "team2": "Almería",
+          "hot": false,
+          "display": "⚽ Granada vs Almería · LaLiga 2"
+        },
+        {
+          "id": "evt_78c0105305a0",
+          "sport": "Football",
+          "league": "Ligue 1",
+          "team1": "AS Monaco",
+          "team2": "OGC Nice",
+          "hot": false,
+          "display": "⚽ AS Monaco vs OGC Nice · Ligue 1"
+        },
+        {
+          "id": "evt_af440abe2312",
+          "sport": "Football",
+          "league": "Ligue 1",
+          "team1": "Toulouse",
+          "team2": "Angers",
+          "hot": false,
+          "display": "⚽ Toulouse vs Angers · Ligue 1"
+        },
+        {
+          "id": "evt_868bee7e604d",
+          "sport": "Football",
+          "league": "Ligue 1",
+          "team1": "Troyes",
+          "team2": "Stade Rennais",
+          "hot": false,
+          "display": "⚽ Troyes vs Stade Rennais · Ligue 1"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 02:29 AM",
+      "match_start_local": "2027-01-03 02:30 AM",
+      "send_at_utc": "2027-01-02T20:29:00+00:00",
+      "match_start_utc": "2027-01-02T20:30:00+00:00",
+      "match_count": 3,
+      "notification": {
+        "title": "⏰ 3 matches starting soon",
+        "body": "⚽ Sporting CP vs Santa Clara · Liga Portugal Betclic\n🏒 Detroit Red Wings vs Edmonton Oilers · NHL\n🏒 Czechia U20 vs Sweden U20 · World Junior Ice Hockey Championships"
+      },
+      "matches": [
+        {
+          "id": "evt_2c9393236f00",
+          "sport": "Football",
+          "league": "Liga Portugal Betclic",
+          "team1": "Sporting CP",
+          "team2": "Santa Clara",
+          "hot": false,
+          "display": "⚽ Sporting CP vs Santa Clara · Liga Portugal Betclic"
+        },
+        {
+          "id": "evt_e290b774a82f",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Detroit Red Wings",
+          "team2": "Edmonton Oilers",
+          "hot": false,
+          "display": "🏒 Detroit Red Wings vs Edmonton Oilers · NHL"
+        },
+        {
+          "id": "evt_270ae4a0d511",
+          "sport": "Hockey",
+          "league": "World Junior Ice Hockey Championships",
+          "team1": "Czechia U20",
+          "team2": "Sweden U20",
+          "hot": false,
+          "display": "🏒 Czechia U20 vs Sweden U20 · World Junior Ice Hockey Championships"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 02:59 AM",
+      "match_start_local": "2027-01-03 03:00 AM",
+      "send_at_utc": "2027-01-02T20:59:00+00:00",
+      "match_start_utc": "2027-01-02T21:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏈 Louisiana Tech Bulldogs vs Memphis Tigers",
+        "body": "NCAA Division FBS · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_d3e4944d156c",
+          "sport": "American football",
+          "league": "NCAA Division FBS",
+          "team1": "Louisiana Tech Bulldogs",
+          "team2": "Memphis Tigers",
+          "hot": false,
+          "display": "🏈 Louisiana Tech Bulldogs vs Memphis Tigers · NCAA Division FBS"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 03:29 AM",
+      "match_start_local": "2027-01-03 03:30 AM",
+      "send_at_utc": "2027-01-02T21:29:00+00:00",
+      "match_start_utc": "2027-01-02T21:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "🏈 North Dakota State Bison vs Ohio Bobcats · NCAA Division FBS\n🏈 Jacksonville Jaguars vs Washington Commanders · NFL"
+      },
+      "matches": [
+        {
+          "id": "evt_95fbf5ad1098",
+          "sport": "American football",
+          "league": "NCAA Division FBS",
+          "team1": "North Dakota State Bison",
+          "team2": "Ohio Bobcats",
+          "hot": false,
+          "display": "🏈 North Dakota State Bison vs Ohio Bobcats · NCAA Division FBS"
+        },
+        {
+          "id": "evt_3108772c1335",
+          "sport": "American football",
+          "league": "NFL",
+          "team1": "Jacksonville Jaguars",
+          "team2": "Washington Commanders",
+          "hot": false,
+          "display": "🏈 Jacksonville Jaguars vs Washington Commanders · NFL"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 03:59 AM",
+      "match_start_local": "2027-01-03 04:00 AM",
+      "send_at_utc": "2027-01-02T21:59:00+00:00",
+      "match_start_utc": "2027-01-02T22:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏀 Denver Nuggets vs New York Knicks",
+        "body": "NBA · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_09187c3cabb8",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "Denver Nuggets",
+          "team2": "New York Knicks",
+          "hot": false,
+          "display": "🏀 Denver Nuggets vs New York Knicks · NBA"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 04:59 AM",
+      "match_start_local": "2027-01-03 05:00 AM",
+      "send_at_utc": "2027-01-02T22:59:00+00:00",
+      "match_start_utc": "2027-01-02T23:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏒 USA U20 vs Latvia U20",
+        "body": "World Junior Ice Hockey Championships · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_2c06c57a9c4d",
+          "sport": "Hockey",
+          "league": "World Junior Ice Hockey Championships",
+          "team1": "USA U20",
+          "team2": "Latvia U20",
+          "hot": false,
+          "display": "🏒 USA U20 vs Latvia U20 · World Junior Ice Hockey Championships"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 05:59 AM",
+      "match_start_local": "2027-01-03 06:00 AM",
+      "send_at_utc": "2027-01-02T23:59:00+00:00",
+      "match_start_utc": "2027-01-03T00:00:00+00:00",
+      "match_count": 9,
+      "notification": {
+        "title": "⏰ 9 matches starting soon",
+        "body": "🏀 Indiana Pacers vs Minnesota Timberwolves · NBA\n🏀 New Orleans Pelicans vs Miami Heat · NBA\n🏒 Carolina Hurricanes vs Nashville Predators · NHL\n🏒 Columbus Blue Jackets vs Boston Bruins · NHL\n🏒 Minnesota Wild vs St. Louis Blues · NHL\n🏒 San Jose Sharks vs Toronto Maple Leafs · NHL\n+ 3 more matches in the app"
+      },
+      "matches": [
+        {
+          "id": "evt_c77f6093df51",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "Indiana Pacers",
+          "team2": "Minnesota Timberwolves",
+          "hot": false,
+          "display": "🏀 Indiana Pacers vs Minnesota Timberwolves · NBA"
+        },
+        {
+          "id": "evt_f440eb52ca71",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "New Orleans Pelicans",
+          "team2": "Miami Heat",
+          "hot": false,
+          "display": "🏀 New Orleans Pelicans vs Miami Heat · NBA"
+        },
+        {
+          "id": "evt_7fbf5069ea8e",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Carolina Hurricanes",
+          "team2": "Nashville Predators",
+          "hot": false,
+          "display": "🏒 Carolina Hurricanes vs Nashville Predators · NHL"
+        },
+        {
+          "id": "evt_eda740e0206e",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Columbus Blue Jackets",
+          "team2": "Boston Bruins",
+          "hot": false,
+          "display": "🏒 Columbus Blue Jackets vs Boston Bruins · NHL"
+        },
+        {
+          "id": "evt_390e427d3643",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Minnesota Wild",
+          "team2": "St. Louis Blues",
+          "hot": false,
+          "display": "🏒 Minnesota Wild vs St. Louis Blues · NHL"
+        },
+        {
+          "id": "evt_53f36dfcd55c",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "San Jose Sharks",
+          "team2": "Toronto Maple Leafs",
+          "hot": false,
+          "display": "🏒 San Jose Sharks vs Toronto Maple Leafs · NHL"
+        },
+        {
+          "id": "evt_1ab001708e84",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Tampa Bay Lightning",
+          "team2": "Buffalo Sabres",
+          "hot": false,
+          "display": "🏒 Tampa Bay Lightning vs Buffalo Sabres · NHL"
+        },
+        {
+          "id": "evt_7ba7d3697bf8",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Washington Capitals",
+          "team2": "Ottawa Senators",
+          "hot": false,
+          "display": "🏒 Washington Capitals vs Ottawa Senators · NHL"
+        },
+        {
+          "id": "evt_c0424738a54b",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Winnipeg Jets",
+          "team2": "Calgary Flames",
+          "hot": false,
+          "display": "🏒 Winnipeg Jets vs Calgary Flames · NHL"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 06:29 AM",
+      "match_start_local": "2027-01-03 06:30 AM",
+      "send_at_utc": "2027-01-03T00:29:00+00:00",
+      "match_start_utc": "2027-01-03T00:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏀 Atlanta Hawks vs Dallas Mavericks",
+        "body": "NBA · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_1c98b249ae59",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "Atlanta Hawks",
+          "team2": "Dallas Mavericks",
+          "hot": false,
+          "display": "🏀 Atlanta Hawks vs Dallas Mavericks · NBA"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 06:49 AM",
+      "match_start_local": "2027-01-03 06:50 AM",
+      "send_at_utc": "2027-01-03T00:49:00+00:00",
+      "match_start_utc": "2027-01-03T00:50:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏈 LSU Tigers vs Iowa State Cyclones",
+        "body": "NCAA Division FBS · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_db0374cee811",
+          "sport": "American football",
+          "league": "NCAA Division FBS",
+          "team1": "LSU Tigers",
+          "team2": "Iowa State Cyclones",
+          "hot": false,
+          "display": "🏈 LSU Tigers vs Iowa State Cyclones · NCAA Division FBS"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 06:59 AM",
+      "match_start_local": "2027-01-03 07:00 AM",
+      "send_at_utc": "2027-01-03T00:59:00+00:00",
+      "match_start_utc": "2027-01-03T01:00:00+00:00",
+      "match_count": 5,
+      "notification": {
+        "title": "⏰ 5 matches starting soon",
+        "body": "🤼 AEW COLLISION\n🏀 Chicago Bulls vs Los Angeles Lakers · NBA\n🏀 Oklahoma City Thunder vs Utah Jazz · NBA\n🏈 Los Angeles Chargers vs Kansas City Chiefs · NFL\n🏒 Dallas Stars vs Chicago Blackhawks · NHL"
+      },
+      "matches": [
+        {
+          "id": "evt_433c2eeb67f3",
+          "sport": "WWE",
+          "league": "AEW COLLISION",
+          "team1": null,
+          "team2": null,
+          "hot": false,
+          "display": "🤼 AEW COLLISION"
+        },
+        {
+          "id": "evt_cb4314aabd8d",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "Chicago Bulls",
+          "team2": "Los Angeles Lakers",
+          "hot": false,
+          "display": "🏀 Chicago Bulls vs Los Angeles Lakers · NBA"
+        },
+        {
+          "id": "evt_b8ced85fe96f",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "Oklahoma City Thunder",
+          "team2": "Utah Jazz",
+          "hot": false,
+          "display": "🏀 Oklahoma City Thunder vs Utah Jazz · NBA"
+        },
+        {
+          "id": "evt_eca0d04f0491",
+          "sport": "American football",
+          "league": "NFL",
+          "team1": "Los Angeles Chargers",
+          "team2": "Kansas City Chiefs",
+          "hot": false,
+          "display": "🏈 Los Angeles Chargers vs Kansas City Chiefs · NFL"
+        },
+        {
+          "id": "evt_9885e34aa3e6",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Dallas Stars",
+          "team2": "Chicago Blackhawks",
+          "hot": false,
+          "display": "🏒 Dallas Stars vs Chicago Blackhawks · NHL"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 07:29 AM",
+      "match_start_local": "2027-01-03 07:30 AM",
+      "send_at_utc": "2027-01-03T01:29:00+00:00",
+      "match_start_utc": "2027-01-03T01:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "🏀 Golden State Warriors vs Brooklyn Nets · NBA\n🏒 Canada U20 vs Slovakia U20 · World Junior Ice Hockey Championships"
+      },
+      "matches": [
+        {
+          "id": "evt_6d4771ae0974",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "Golden State Warriors",
+          "team2": "Brooklyn Nets",
+          "hot": false,
+          "display": "🏀 Golden State Warriors vs Brooklyn Nets · NBA"
+        },
+        {
+          "id": "evt_7c3c5ea596a3",
+          "sport": "Hockey",
+          "league": "World Junior Ice Hockey Championships",
+          "team1": "Canada U20",
+          "team2": "Slovakia U20",
+          "hot": false,
+          "display": "🏒 Canada U20 vs Slovakia U20 · World Junior Ice Hockey Championships"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 07:59 AM",
+      "match_start_local": "2027-01-03 08:00 AM",
+      "send_at_utc": "2027-01-03T01:59:00+00:00",
+      "match_start_utc": "2027-01-03T02:00:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "🏀 Phoenix Suns vs Sacramento Kings · NBA\n🏒 Los Angeles Kings vs New Jersey Devils · NHL"
+      },
+      "matches": [
+        {
+          "id": "evt_d85c930087bc",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "Phoenix Suns",
+          "team2": "Sacramento Kings",
+          "hot": false,
+          "display": "🏀 Phoenix Suns vs Sacramento Kings · NBA"
+        },
+        {
+          "id": "evt_12991755bab6",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Los Angeles Kings",
+          "team2": "New Jersey Devils",
+          "hot": false,
+          "display": "🏒 Los Angeles Kings vs New Jersey Devils · NHL"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 08:59 AM",
+      "match_start_local": "2027-01-03 09:00 AM",
+      "send_at_utc": "2027-01-03T02:59:00+00:00",
+      "match_start_utc": "2027-01-03T03:00:00+00:00",
+      "match_count": 4,
+      "notification": {
+        "title": "⏰ 4 matches starting soon",
+        "body": "🏀 Portland Trail Blazers vs Boston Celtics · NBA\n🏒 Seattle Kraken vs New York Islanders · NHL\n🏒 Utah Mammoth vs Vancouver Canucks · NHL\n🏒 Vegas Golden Knights vs Colorado Avalanche · NHL"
+      },
+      "matches": [
+        {
+          "id": "evt_ee9020831f68",
+          "sport": "Basketball",
+          "league": "NBA",
+          "team1": "Portland Trail Blazers",
+          "team2": "Boston Celtics",
+          "hot": false,
+          "display": "🏀 Portland Trail Blazers vs Boston Celtics · NBA"
+        },
+        {
+          "id": "evt_4209d1883354",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Seattle Kraken",
+          "team2": "New York Islanders",
+          "hot": false,
+          "display": "🏒 Seattle Kraken vs New York Islanders · NHL"
+        },
+        {
+          "id": "evt_31259dd8ecbd",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Utah Mammoth",
+          "team2": "Vancouver Canucks",
+          "hot": false,
+          "display": "🏒 Utah Mammoth vs Vancouver Canucks · NHL"
+        },
+        {
+          "id": "evt_0b5a50f36072",
+          "sport": "Hockey",
+          "league": "NHL",
+          "team1": "Vegas Golden Knights",
+          "team2": "Colorado Avalanche",
+          "hot": false,
+          "display": "🏒 Vegas Golden Knights vs Colorado Avalanche · NHL"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 12:29 PM",
+      "match_start_local": "2027-01-03 12:30 PM",
+      "send_at_utc": "2027-01-03T06:29:00+00:00",
+      "match_start_utc": "2027-01-03T06:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 D3 Trophy T20 2026",
+        "body": "Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_182901fb24be",
+          "sport": "Cricket",
+          "league": "D3 Trophy T20 2026",
+          "team1": null,
+          "team2": null,
+          "hot": false,
+          "display": "🏏 D3 Trophy T20 2026"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 02:29 PM",
+      "match_start_local": "2027-01-03 02:30 PM",
+      "send_at_utc": "2027-01-03T08:29:00+00:00",
+      "match_start_utc": "2027-01-03T08:30:00+00:00",
+      "match_count": 2,
+      "notification": {
+        "title": "⏰ 2 matches starting soon",
+        "body": "🏏 South Africa vs England · Basil D'Oliveira Trophy\n🏏 India vs Zimbabwe · One Day International"
+      },
+      "matches": [
+        {
+          "id": "evt_4432632ef35e",
+          "sport": "Cricket",
+          "league": "Basil D'Oliveira Trophy",
+          "team1": "South Africa",
+          "team2": "England",
+          "hot": false,
+          "display": "🏏 South Africa vs England · Basil D'Oliveira Trophy"
+        },
+        {
+          "id": "evt_e711e4fd83fa",
+          "sport": "Cricket",
+          "league": "One Day International",
+          "team1": "India",
+          "team2": "Zimbabwe",
+          "hot": false,
+          "display": "🏏 India vs Zimbabwe · One Day International"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-03 05:29 PM",
+      "match_start_local": "2027-01-03 05:30 PM",
+      "send_at_utc": "2027-01-03T11:29:00+00:00",
+      "match_start_utc": "2027-01-03T11:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "⚽ Inter vs Sassuolo",
+        "body": "Serie A · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_fc04aa0b6f1e",
+          "sport": "Football",
+          "league": "Serie A",
+          "team1": "Inter",
+          "team2": "Sassuolo",
+          "hot": false,
+          "display": "⚽ Inter vs Sassuolo · Serie A"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-04 05:29 AM",
+      "match_start_local": "2027-01-04 05:30 AM",
+      "send_at_utc": "2027-01-03T23:29:00+00:00",
+      "match_start_utc": "2027-01-03T23:30:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🏏 Australia vs New Zealand",
+        "body": "Trans-Tasman Trophy · Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_5776c1a00ac6",
+          "sport": "Cricket",
+          "league": "Trans-Tasman Trophy",
+          "team1": "Australia",
+          "team2": "New Zealand",
+          "hot": false,
+          "display": "🏏 Australia vs New Zealand · Trans-Tasman Trophy"
+        }
+      ]
+    },
+    {
+      "status": "scheduled",
+      "send_at_local": "2027-01-05 06:59 AM",
+      "match_start_local": "2027-01-05 07:00 AM",
+      "send_at_utc": "2027-01-05T00:59:00+00:00",
+      "match_start_utc": "2027-01-05T01:00:00+00:00",
+      "match_count": 1,
+      "notification": {
+        "title": "🤼 WWE Monday Night RAW",
+        "body": "Starting soon"
+      },
+      "matches": [
+        {
+          "id": "evt_fd4573e1b5f8",
+          "sport": "WWE",
+          "league": "WWE Monday Night RAW",
+          "team1": null,
+          "team2": null,
+          "hot": false,
+          "display": "🤼 WWE Monday Night RAW"
+        }
+      ]
+    }
+  ]
+}
