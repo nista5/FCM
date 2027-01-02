@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:31:15+00:00",
+  "generated_at": "2027-01-02T09:35:19+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -28,8 +28,8 @@
       "match_start_utc": "2027-01-02T11:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "⚽ Cagliari vs Genoa",
-        "body": "Serie A · Starting soon"
+        "title": "CAG vs GEN – Starting Soon",
+        "body": "Serie A live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -39,7 +39,7 @@
           "team1": "Cagliari",
           "team2": "Genoa",
           "hot": false,
-          "display": "⚽ Cagliari vs Genoa · Serie A"
+          "display": "CAG vs GEN"
         }
       ]
     },
@@ -51,8 +51,8 @@
       "match_start_utc": "2027-01-02T12:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "⚽ Brighton & Hove Albion vs Manchester United",
-        "body": "Premier League · Starting soon"
+        "title": "BHA vs MU – Starting Soon",
+        "body": "Premier League live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -62,7 +62,7 @@
           "team1": "Brighton & Hove Albion",
           "team2": "Manchester United",
           "hot": false,
-          "display": "⚽ Brighton & Hove Albion vs Manchester United · Premier League"
+          "display": "BHA vs MU"
         }
       ]
     },
@@ -75,7 +75,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Rayo Vallecano vs Atlético Madrid · LaLiga\n⚽ Eibar vs Real Sociedad B · LaLiga 2"
+        "body": "RV vs ATM\nEIB vs RSB\nTap to watch live."
       },
       "matches": [
         {
@@ -85,7 +85,7 @@
           "team1": "Rayo Vallecano",
           "team2": "Atlético Madrid",
           "hot": false,
-          "display": "⚽ Rayo Vallecano vs Atlético Madrid · LaLiga"
+          "display": "RV vs ATM"
         },
         {
           "id": "evt_bb300e08c902",
@@ -94,7 +94,7 @@
           "team1": "Eibar",
           "team2": "Real Sociedad B",
           "hot": false,
-          "display": "⚽ Eibar vs Real Sociedad B · LaLiga 2"
+          "display": "EIB vs RSB"
         }
       ]
     },
@@ -106,8 +106,8 @@
       "match_start_utc": "2027-01-02T13:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "⚽ Al Faisaly vs Al-Riyadh",
-        "body": "Saudi Pro League · Starting soon"
+        "title": "AF vs AR – Starting Soon",
+        "body": "Saudi Pro League live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -117,7 +117,7 @@
           "team1": "Al Faisaly",
           "team2": "Al-Riyadh",
           "hot": false,
-          "display": "⚽ Al Faisaly vs Al-Riyadh · Saudi Pro League"
+          "display": "AF vs AR"
         }
       ]
     },
@@ -130,7 +130,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Fiorentina vs Lazio · Serie A\n⚽ Torino vs Venezia · Serie A"
+        "body": "FIO vs LAZ\nTOR vs VEN\nTap to watch live."
       },
       "matches": [
         {
@@ -140,7 +140,7 @@
           "team1": "Fiorentina",
           "team2": "Lazio",
           "hot": false,
-          "display": "⚽ Fiorentina vs Lazio · Serie A"
+          "display": "FIO vs LAZ"
         },
         {
           "id": "evt_44599cef03af",
@@ -149,7 +149,7 @@
           "team1": "Torino",
           "team2": "Venezia",
           "hot": false,
-          "display": "⚽ Torino vs Venezia · Serie A"
+          "display": "TOR vs VEN"
         }
       ]
     },
@@ -161,8 +161,8 @@
       "match_start_utc": "2027-01-02T14:55:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "⚽ Diriyah vs Al-Shabab",
-        "body": "Saudi Pro League · Starting soon"
+        "title": "DIR vs AS – Starting Soon",
+        "body": "Saudi Pro League live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -172,7 +172,7 @@
           "team1": "Diriyah",
           "team2": "Al-Shabab",
           "hot": false,
-          "display": "⚽ Diriyah vs Al-Shabab · Saudi Pro League"
+          "display": "DIR vs AS"
         }
       ]
     },
@@ -185,7 +185,7 @@
       "match_count": 5,
       "notification": {
         "title": "⏰ 5 matches starting soon",
-        "body": "⚽ Arsenal vs Ipswich Town · Premier League\n⚽ Brentford vs Crystal Palace · Premier League\n⚽ Liverpool FC vs Coventry City · Premier League\n⚽ Nottingham Forest vs Fulham · Premier League\n⚽ Sunderland vs Hull City · Premier League"
+        "body": "ARS vs IT\nBRE vs CP\nLF vs CC\n+2 more matches\nTap to watch live."
       },
       "matches": [
         {
@@ -195,7 +195,7 @@
           "team1": "Arsenal",
           "team2": "Ipswich Town",
           "hot": false,
-          "display": "⚽ Arsenal vs Ipswich Town · Premier League"
+          "display": "ARS vs IT"
         },
         {
           "id": "evt_453d2cdb94e6",
@@ -204,7 +204,7 @@
           "team1": "Brentford",
           "team2": "Crystal Palace",
           "hot": false,
-          "display": "⚽ Brentford vs Crystal Palace · Premier League"
+          "display": "BRE vs CP"
         },
         {
           "id": "evt_bfd7d850ceb3",
@@ -213,7 +213,7 @@
           "team1": "Liverpool FC",
           "team2": "Coventry City",
           "hot": false,
-          "display": "⚽ Liverpool FC vs Coventry City · Premier League"
+          "display": "LF vs CC"
         },
         {
           "id": "evt_dd07f3da0196",
@@ -222,7 +222,7 @@
           "team1": "Nottingham Forest",
           "team2": "Fulham",
           "hot": false,
-          "display": "⚽ Nottingham Forest vs Fulham · Premier League"
+          "display": "NF vs FUL"
         },
         {
           "id": "evt_9b5b894c5ffb",
@@ -231,7 +231,7 @@
           "team1": "Sunderland",
           "team2": "Hull City",
           "hot": false,
-          "display": "⚽ Sunderland vs Hull City · Premier League"
+          "display": "SUN vs HC"
         }
       ]
     },
@@ -244,7 +244,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Levante UD vs Valencia · LaLiga\n⚽ Girona FC vs CE Sabadell · LaLiga 2"
+        "body": "LU vs VAL\nGF vs CS\nTap to watch live."
       },
       "matches": [
         {
@@ -254,7 +254,7 @@
           "team1": "Levante UD",
           "team2": "Valencia",
           "hot": false,
-          "display": "⚽ Levante UD vs Valencia · LaLiga"
+          "display": "LU vs VAL"
         },
         {
           "id": "evt_2c7858487130",
@@ -263,7 +263,7 @@
           "team1": "Girona FC",
           "team2": "CE Sabadell",
           "hot": false,
-          "display": "⚽ Girona FC vs CE Sabadell · LaLiga 2"
+          "display": "GF vs CS"
         }
       ]
     },
@@ -276,7 +276,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "⚽ Stade Brestois vs Olympique de Marseille · Ligue 1\n🏒 Norway U20 vs Germany U20 · World Junior Ice Hockey Championships"
+        "body": "SB vs ODM\nNU vs GU\nTap to watch live."
       },
       "matches": [
         {
@@ -286,7 +286,7 @@
           "team1": "Stade Brestois",
           "team2": "Olympique de Marseille",
           "hot": false,
-          "display": "⚽ Stade Brestois vs Olympique de Marseille · Ligue 1"
+          "display": "SB vs ODM"
         },
         {
           "id": "evt_8fa601fecc1c",
@@ -295,7 +295,7 @@
           "team1": "Norway U20",
           "team2": "Germany U20",
           "hot": false,
-          "display": "🏒 Norway U20 vs Germany U20 · World Junior Ice Hockey Championships"
+          "display": "NU vs GU"
         }
       ]
     },
@@ -307,8 +307,8 @@
       "match_start_utc": "2027-01-02T16:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "⚽ Al-Qadsiah vs Al-Khaleej",
-        "body": "Saudi Pro League · Starting soon"
+        "title": "AQ vs AK – Starting Soon",
+        "body": "Saudi Pro League live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -318,7 +318,7 @@
           "team1": "Al-Qadsiah",
           "team2": "Al-Khaleej",
           "hot": false,
-          "display": "⚽ Al-Qadsiah vs Al-Khaleej · Saudi Pro League"
+          "display": "AQ vs AK"
         }
       ]
     },
@@ -331,7 +331,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "🏈 Wisconsin Badgers vs Oklahoma Sooners · NCAA Division FBS\n⚽ AS Roma vs Frosinone · Serie A"
+        "body": "WB vs OS\nAR vs FRO\nTap to watch live."
       },
       "matches": [
         {
@@ -341,7 +341,7 @@
           "team1": "Wisconsin Badgers",
           "team2": "Oklahoma Sooners",
           "hot": false,
-          "display": "🏈 Wisconsin Badgers vs Oklahoma Sooners · NCAA Division FBS"
+          "display": "WB vs OS"
         },
         {
           "id": "evt_22fee09d6c02",
@@ -350,7 +350,7 @@
           "team1": "AS Roma",
           "team2": "Frosinone",
           "hot": false,
-          "display": "⚽ AS Roma vs Frosinone · Serie A"
+          "display": "AR vs FRO"
         }
       ]
     },
@@ -363,7 +363,7 @@
       "match_count": 3,
       "notification": {
         "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Real Sociedad vs Osasuna · LaLiga\n⚽ Real Valladolid vs Burgos Club de Fútbol · LaLiga 2\n⚽ Bournemouth vs Aston Villa · Premier League"
+        "body": "RS vs OSA\nRV vs BCD\nBOU vs AV\nTap to watch live."
       },
       "matches": [
         {
@@ -373,7 +373,7 @@
           "team1": "Real Sociedad",
           "team2": "Osasuna",
           "hot": false,
-          "display": "⚽ Real Sociedad vs Osasuna · LaLiga"
+          "display": "RS vs OSA"
         },
         {
           "id": "evt_63abef43e817",
@@ -382,7 +382,7 @@
           "team1": "Real Valladolid",
           "team2": "Burgos Club de Fútbol",
           "hot": false,
-          "display": "⚽ Real Valladolid vs Burgos Club de Fútbol · LaLiga 2"
+          "display": "RV vs BCD"
         },
         {
           "id": "evt_9542774f5622",
@@ -391,7 +391,7 @@
           "team1": "Bournemouth",
           "team2": "Aston Villa",
           "hot": false,
-          "display": "⚽ Bournemouth vs Aston Villa · Premier League"
+          "display": "BOU vs AV"
         }
       ]
     },
@@ -404,7 +404,7 @@
       "match_count": 3,
       "notification": {
         "title": "⏰ 3 matches starting soon",
-        "body": "🏀 Charlotte Hornets vs Cleveland Cavaliers · NBA\n🏒 Florida Panthers vs Montréal Canadiens · NHL\n🏒 Finland U20 vs Switzerland U20 · World Junior Ice Hockey Championships"
+        "body": "CH vs CC\nFP vs MAC\nFU vs SU\nTap to watch live."
       },
       "matches": [
         {
@@ -414,7 +414,7 @@
           "team1": "Charlotte Hornets",
           "team2": "Cleveland Cavaliers",
           "hot": false,
-          "display": "🏀 Charlotte Hornets vs Cleveland Cavaliers · NBA"
+          "display": "CH vs CC"
         },
         {
           "id": "evt_d563a5f9d0b5",
@@ -423,7 +423,7 @@
           "team1": "Florida Panthers",
           "team2": "Montréal Canadiens",
           "hot": false,
-          "display": "🏒 Florida Panthers vs Montréal Canadiens · NHL"
+          "display": "FP vs MAC"
         },
         {
           "id": "evt_184e92cb80b4",
@@ -432,7 +432,7 @@
           "team1": "Finland U20",
           "team2": "Switzerland U20",
           "hot": false,
-          "display": "🏒 Finland U20 vs Switzerland U20 · World Junior Ice Hockey Championships"
+          "display": "FU vs SU"
         }
       ]
     },
@@ -444,8 +444,8 @@
       "match_start_utc": "2027-01-02T19:45:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "⚽ Monza vs AC Milan",
-        "body": "Serie A · Starting soon"
+        "title": "MON vs AM – Starting Soon",
+        "body": "Serie A live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -455,7 +455,7 @@
           "team1": "Monza",
           "team2": "AC Milan",
           "hot": false,
-          "display": "⚽ Monza vs AC Milan · Serie A"
+          "display": "MON vs AM"
         }
       ]
     },
@@ -468,7 +468,7 @@
       "match_count": 5,
       "notification": {
         "title": "⏰ 5 matches starting soon",
-        "body": "⚽ Espanyol vs FC Barcelona · LaLiga\n⚽ Granada vs Almería · LaLiga 2\n⚽ AS Monaco vs OGC Nice · Ligue 1\n⚽ Toulouse vs Angers · Ligue 1\n⚽ Troyes vs Stade Rennais · Ligue 1"
+        "body": "ESP vs FB\nGRA vs AA\nAM vs ON\n+2 more matches\nTap to watch live."
       },
       "matches": [
         {
@@ -478,7 +478,7 @@
           "team1": "Espanyol",
           "team2": "FC Barcelona",
           "hot": false,
-          "display": "⚽ Espanyol vs FC Barcelona · LaLiga"
+          "display": "ESP vs FB"
         },
         {
           "id": "evt_53b71984d29d",
@@ -487,7 +487,7 @@
           "team1": "Granada",
           "team2": "Almería",
           "hot": false,
-          "display": "⚽ Granada vs Almería · LaLiga 2"
+          "display": "GRA vs AA"
         },
         {
           "id": "evt_78c0105305a0",
@@ -496,7 +496,7 @@
           "team1": "AS Monaco",
           "team2": "OGC Nice",
           "hot": false,
-          "display": "⚽ AS Monaco vs OGC Nice · Ligue 1"
+          "display": "AM vs ON"
         },
         {
           "id": "evt_af440abe2312",
@@ -505,7 +505,7 @@
           "team1": "Toulouse",
           "team2": "Angers",
           "hot": false,
-          "display": "⚽ Toulouse vs Angers · Ligue 1"
+          "display": "TOU vs ANG"
         },
         {
           "id": "evt_868bee7e604d",
@@ -514,7 +514,7 @@
           "team1": "Troyes",
           "team2": "Stade Rennais",
           "hot": false,
-          "display": "⚽ Troyes vs Stade Rennais · Ligue 1"
+          "display": "TRO vs SR"
         }
       ]
     },
@@ -527,7 +527,7 @@
       "match_count": 3,
       "notification": {
         "title": "⏰ 3 matches starting soon",
-        "body": "⚽ Sporting CP vs Santa Clara · Liga Portugal Betclic\n🏒 Detroit Red Wings vs Edmonton Oilers · NHL\n🏒 Czechia U20 vs Sweden U20 · World Junior Ice Hockey Championships"
+        "body": "SC vs SC\nDRW vs EO\nCU vs SU\nTap to watch live."
       },
       "matches": [
         {
@@ -537,7 +537,7 @@
           "team1": "Sporting CP",
           "team2": "Santa Clara",
           "hot": false,
-          "display": "⚽ Sporting CP vs Santa Clara · Liga Portugal Betclic"
+          "display": "SC vs SC"
         },
         {
           "id": "evt_e290b774a82f",
@@ -546,7 +546,7 @@
           "team1": "Detroit Red Wings",
           "team2": "Edmonton Oilers",
           "hot": false,
-          "display": "🏒 Detroit Red Wings vs Edmonton Oilers · NHL"
+          "display": "DRW vs EO"
         },
         {
           "id": "evt_270ae4a0d511",
@@ -555,7 +555,7 @@
           "team1": "Czechia U20",
           "team2": "Sweden U20",
           "hot": false,
-          "display": "🏒 Czechia U20 vs Sweden U20 · World Junior Ice Hockey Championships"
+          "display": "CU vs SU"
         }
       ]
     },
@@ -567,8 +567,8 @@
       "match_start_utc": "2027-01-02T21:00:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏈 Louisiana Tech Bulldogs vs Memphis Tigers",
-        "body": "NCAA Division FBS · Starting soon"
+        "title": "LTB vs MT – Starting Soon",
+        "body": "NCAA Division FBS live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -578,7 +578,7 @@
           "team1": "Louisiana Tech Bulldogs",
           "team2": "Memphis Tigers",
           "hot": false,
-          "display": "🏈 Louisiana Tech Bulldogs vs Memphis Tigers · NCAA Division FBS"
+          "display": "LTB vs MT"
         }
       ]
     },
@@ -591,7 +591,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "🏈 North Dakota State Bison vs Ohio Bobcats · NCAA Division FBS\n🏈 Jacksonville Jaguars vs Washington Commanders · NFL"
+        "body": "NDS vs OB\nJJ vs WC\nTap to watch live."
       },
       "matches": [
         {
@@ -601,7 +601,7 @@
           "team1": "North Dakota State Bison",
           "team2": "Ohio Bobcats",
           "hot": false,
-          "display": "🏈 North Dakota State Bison vs Ohio Bobcats · NCAA Division FBS"
+          "display": "NDS vs OB"
         },
         {
           "id": "evt_3108772c1335",
@@ -610,7 +610,7 @@
           "team1": "Jacksonville Jaguars",
           "team2": "Washington Commanders",
           "hot": false,
-          "display": "🏈 Jacksonville Jaguars vs Washington Commanders · NFL"
+          "display": "JJ vs WC"
         }
       ]
     },
@@ -622,8 +622,8 @@
       "match_start_utc": "2027-01-02T22:00:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏀 Denver Nuggets vs New York Knicks",
-        "body": "NBA · Starting soon"
+        "title": "DN vs NYK – Starting Soon",
+        "body": "NBA live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -633,7 +633,7 @@
           "team1": "Denver Nuggets",
           "team2": "New York Knicks",
           "hot": false,
-          "display": "🏀 Denver Nuggets vs New York Knicks · NBA"
+          "display": "DN vs NYK"
         }
       ]
     },
@@ -645,8 +645,8 @@
       "match_start_utc": "2027-01-02T23:00:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏒 USA U20 vs Latvia U20",
-        "body": "World Junior Ice Hockey Championships · Starting soon"
+        "title": "UU vs LU – Starting Soon",
+        "body": "World Junior Ice Hockey Championships live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -656,7 +656,7 @@
           "team1": "USA U20",
           "team2": "Latvia U20",
           "hot": false,
-          "display": "🏒 USA U20 vs Latvia U20 · World Junior Ice Hockey Championships"
+          "display": "UU vs LU"
         }
       ]
     },
@@ -669,7 +669,7 @@
       "match_count": 9,
       "notification": {
         "title": "⏰ 9 matches starting soon",
-        "body": "🏀 Indiana Pacers vs Minnesota Timberwolves · NBA\n🏀 New Orleans Pelicans vs Miami Heat · NBA\n🏒 Carolina Hurricanes vs Nashville Predators · NHL\n🏒 Columbus Blue Jackets vs Boston Bruins · NHL\n🏒 Minnesota Wild vs St. Louis Blues · NHL\n🏒 San Jose Sharks vs Toronto Maple Leafs · NHL\n+ 3 more matches in the app"
+        "body": "IP vs MT\nNOP vs MH\nCH vs NP\n+6 more matches\nTap to watch live."
       },
       "matches": [
         {
@@ -679,7 +679,7 @@
           "team1": "Indiana Pacers",
           "team2": "Minnesota Timberwolves",
           "hot": false,
-          "display": "🏀 Indiana Pacers vs Minnesota Timberwolves · NBA"
+          "display": "IP vs MT"
         },
         {
           "id": "evt_f440eb52ca71",
@@ -688,7 +688,7 @@
           "team1": "New Orleans Pelicans",
           "team2": "Miami Heat",
           "hot": false,
-          "display": "🏀 New Orleans Pelicans vs Miami Heat · NBA"
+          "display": "NOP vs MH"
         },
         {
           "id": "evt_7fbf5069ea8e",
@@ -697,7 +697,7 @@
           "team1": "Carolina Hurricanes",
           "team2": "Nashville Predators",
           "hot": false,
-          "display": "🏒 Carolina Hurricanes vs Nashville Predators · NHL"
+          "display": "CH vs NP"
         },
         {
           "id": "evt_eda740e0206e",
@@ -706,7 +706,7 @@
           "team1": "Columbus Blue Jackets",
           "team2": "Boston Bruins",
           "hot": false,
-          "display": "🏒 Columbus Blue Jackets vs Boston Bruins · NHL"
+          "display": "CBJ vs BB"
         },
         {
           "id": "evt_390e427d3643",
@@ -715,7 +715,7 @@
           "team1": "Minnesota Wild",
           "team2": "St. Louis Blues",
           "hot": false,
-          "display": "🏒 Minnesota Wild vs St. Louis Blues · NHL"
+          "display": "MW vs SLB"
         },
         {
           "id": "evt_53f36dfcd55c",
@@ -724,7 +724,7 @@
           "team1": "San Jose Sharks",
           "team2": "Toronto Maple Leafs",
           "hot": false,
-          "display": "🏒 San Jose Sharks vs Toronto Maple Leafs · NHL"
+          "display": "SJS vs TML"
         },
         {
           "id": "evt_1ab001708e84",
@@ -733,7 +733,7 @@
           "team1": "Tampa Bay Lightning",
           "team2": "Buffalo Sabres",
           "hot": false,
-          "display": "🏒 Tampa Bay Lightning vs Buffalo Sabres · NHL"
+          "display": "TBL vs BS"
         },
         {
           "id": "evt_7ba7d3697bf8",
@@ -742,7 +742,7 @@
           "team1": "Washington Capitals",
           "team2": "Ottawa Senators",
           "hot": false,
-          "display": "🏒 Washington Capitals vs Ottawa Senators · NHL"
+          "display": "WC vs OS"
         },
         {
           "id": "evt_c0424738a54b",
@@ -751,7 +751,7 @@
           "team1": "Winnipeg Jets",
           "team2": "Calgary Flames",
           "hot": false,
-          "display": "🏒 Winnipeg Jets vs Calgary Flames · NHL"
+          "display": "WJ vs CF"
         }
       ]
     },
@@ -763,8 +763,8 @@
       "match_start_utc": "2027-01-03T00:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏀 Atlanta Hawks vs Dallas Mavericks",
-        "body": "NBA · Starting soon"
+        "title": "AH vs DM – Starting Soon",
+        "body": "NBA live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -774,7 +774,7 @@
           "team1": "Atlanta Hawks",
           "team2": "Dallas Mavericks",
           "hot": false,
-          "display": "🏀 Atlanta Hawks vs Dallas Mavericks · NBA"
+          "display": "AH vs DM"
         }
       ]
     },
@@ -786,8 +786,8 @@
       "match_start_utc": "2027-01-03T00:50:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏈 LSU Tigers vs Iowa State Cyclones",
-        "body": "NCAA Division FBS · Starting soon"
+        "title": "LT vs ISC – Starting Soon",
+        "body": "NCAA Division FBS live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -797,7 +797,7 @@
           "team1": "LSU Tigers",
           "team2": "Iowa State Cyclones",
           "hot": false,
-          "display": "🏈 LSU Tigers vs Iowa State Cyclones · NCAA Division FBS"
+          "display": "LT vs ISC"
         }
       ]
     },
@@ -810,7 +810,7 @@
       "match_count": 5,
       "notification": {
         "title": "⏰ 5 matches starting soon",
-        "body": "🤼 AEW COLLISION\n🏀 Chicago Bulls vs Los Angeles Lakers · NBA\n🏀 Oklahoma City Thunder vs Utah Jazz · NBA\n🏈 Los Angeles Chargers vs Kansas City Chiefs · NFL\n🏒 Dallas Stars vs Chicago Blackhawks · NHL"
+        "body": "AEW COLLISION\nCB vs LAL\nOCT vs UJ\n+2 more matches\nTap to watch live."
       },
       "matches": [
         {
@@ -820,7 +820,7 @@
           "team1": null,
           "team2": null,
           "hot": false,
-          "display": "🤼 AEW COLLISION"
+          "display": "AEW COLLISION"
         },
         {
           "id": "evt_cb4314aabd8d",
@@ -829,7 +829,7 @@
           "team1": "Chicago Bulls",
           "team2": "Los Angeles Lakers",
           "hot": false,
-          "display": "🏀 Chicago Bulls vs Los Angeles Lakers · NBA"
+          "display": "CB vs LAL"
         },
         {
           "id": "evt_b8ced85fe96f",
@@ -838,7 +838,7 @@
           "team1": "Oklahoma City Thunder",
           "team2": "Utah Jazz",
           "hot": false,
-          "display": "🏀 Oklahoma City Thunder vs Utah Jazz · NBA"
+          "display": "OCT vs UJ"
         },
         {
           "id": "evt_eca0d04f0491",
@@ -847,7 +847,7 @@
           "team1": "Los Angeles Chargers",
           "team2": "Kansas City Chiefs",
           "hot": false,
-          "display": "🏈 Los Angeles Chargers vs Kansas City Chiefs · NFL"
+          "display": "LAC vs KCC"
         },
         {
           "id": "evt_9885e34aa3e6",
@@ -856,7 +856,7 @@
           "team1": "Dallas Stars",
           "team2": "Chicago Blackhawks",
           "hot": false,
-          "display": "🏒 Dallas Stars vs Chicago Blackhawks · NHL"
+          "display": "DS vs CB"
         }
       ]
     },
@@ -869,7 +869,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "🏀 Golden State Warriors vs Brooklyn Nets · NBA\n🏒 Canada U20 vs Slovakia U20 · World Junior Ice Hockey Championships"
+        "body": "GSW vs BN\nCU vs SU\nTap to watch live."
       },
       "matches": [
         {
@@ -879,7 +879,7 @@
           "team1": "Golden State Warriors",
           "team2": "Brooklyn Nets",
           "hot": false,
-          "display": "🏀 Golden State Warriors vs Brooklyn Nets · NBA"
+          "display": "GSW vs BN"
         },
         {
           "id": "evt_7c3c5ea596a3",
@@ -888,7 +888,7 @@
           "team1": "Canada U20",
           "team2": "Slovakia U20",
           "hot": false,
-          "display": "🏒 Canada U20 vs Slovakia U20 · World Junior Ice Hockey Championships"
+          "display": "CU vs SU"
         }
       ]
     },
@@ -901,7 +901,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "🏀 Phoenix Suns vs Sacramento Kings · NBA\n🏒 Los Angeles Kings vs New Jersey Devils · NHL"
+        "body": "PS vs SK\nLAK vs NJD\nTap to watch live."
       },
       "matches": [
         {
@@ -911,7 +911,7 @@
           "team1": "Phoenix Suns",
           "team2": "Sacramento Kings",
           "hot": false,
-          "display": "🏀 Phoenix Suns vs Sacramento Kings · NBA"
+          "display": "PS vs SK"
         },
         {
           "id": "evt_12991755bab6",
@@ -920,7 +920,7 @@
           "team1": "Los Angeles Kings",
           "team2": "New Jersey Devils",
           "hot": false,
-          "display": "🏒 Los Angeles Kings vs New Jersey Devils · NHL"
+          "display": "LAK vs NJD"
         }
       ]
     },
@@ -933,7 +933,7 @@
       "match_count": 4,
       "notification": {
         "title": "⏰ 4 matches starting soon",
-        "body": "🏀 Portland Trail Blazers vs Boston Celtics · NBA\n🏒 Seattle Kraken vs New York Islanders · NHL\n🏒 Utah Mammoth vs Vancouver Canucks · NHL\n🏒 Vegas Golden Knights vs Colorado Avalanche · NHL"
+        "body": "PTB vs BC\nSK vs NYI\nUM vs VC\n+1 more matches\nTap to watch live."
       },
       "matches": [
         {
@@ -943,7 +943,7 @@
           "team1": "Portland Trail Blazers",
           "team2": "Boston Celtics",
           "hot": false,
-          "display": "🏀 Portland Trail Blazers vs Boston Celtics · NBA"
+          "display": "PTB vs BC"
         },
         {
           "id": "evt_4209d1883354",
@@ -952,7 +952,7 @@
           "team1": "Seattle Kraken",
           "team2": "New York Islanders",
           "hot": false,
-          "display": "🏒 Seattle Kraken vs New York Islanders · NHL"
+          "display": "SK vs NYI"
         },
         {
           "id": "evt_31259dd8ecbd",
@@ -961,7 +961,7 @@
           "team1": "Utah Mammoth",
           "team2": "Vancouver Canucks",
           "hot": false,
-          "display": "🏒 Utah Mammoth vs Vancouver Canucks · NHL"
+          "display": "UM vs VC"
         },
         {
           "id": "evt_0b5a50f36072",
@@ -970,7 +970,7 @@
           "team1": "Vegas Golden Knights",
           "team2": "Colorado Avalanche",
           "hot": false,
-          "display": "🏒 Vegas Golden Knights vs Colorado Avalanche · NHL"
+          "display": "VGK vs CA"
         }
       ]
     },
@@ -982,8 +982,8 @@
       "match_start_utc": "2027-01-03T06:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏏 D3 Trophy T20 2026",
-        "body": "Starting soon"
+        "title": "D3 Trophy T20 2026 – Starting Soon",
+        "body": "Live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -993,7 +993,7 @@
           "team1": null,
           "team2": null,
           "hot": false,
-          "display": "🏏 D3 Trophy T20 2026"
+          "display": "D3 Trophy T20 2026"
         }
       ]
     },
@@ -1006,7 +1006,7 @@
       "match_count": 2,
       "notification": {
         "title": "⏰ 2 matches starting soon",
-        "body": "🏏 South Africa vs England · Basil D'Oliveira Trophy\n🏏 India vs Zimbabwe · One Day International"
+        "body": "SA vs ENG\nIND vs ZIM\nTap to watch live."
       },
       "matches": [
         {
@@ -1016,7 +1016,7 @@
           "team1": "South Africa",
           "team2": "England",
           "hot": false,
-          "display": "🏏 South Africa vs England · Basil D'Oliveira Trophy"
+          "display": "SA vs ENG"
         },
         {
           "id": "evt_e711e4fd83fa",
@@ -1025,7 +1025,7 @@
           "team1": "India",
           "team2": "Zimbabwe",
           "hot": false,
-          "display": "🏏 India vs Zimbabwe · One Day International"
+          "display": "IND vs ZIM"
         }
       ]
     },
@@ -1037,8 +1037,8 @@
       "match_start_utc": "2027-01-03T11:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "⚽ Inter vs Sassuolo",
-        "body": "Serie A · Starting soon"
+        "title": "INT vs SAS – Starting Soon",
+        "body": "Serie A live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -1048,7 +1048,7 @@
           "team1": "Inter",
           "team2": "Sassuolo",
           "hot": false,
-          "display": "⚽ Inter vs Sassuolo · Serie A"
+          "display": "INT vs SAS"
         }
       ]
     },
@@ -1060,8 +1060,8 @@
       "match_start_utc": "2027-01-03T23:30:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🏏 Australia vs New Zealand",
-        "body": "Trans-Tasman Trophy · Starting soon"
+        "title": "AUS vs NZ – Starting Soon",
+        "body": "Trans-Tasman Trophy live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -1071,7 +1071,7 @@
           "team1": "Australia",
           "team2": "New Zealand",
           "hot": false,
-          "display": "🏏 Australia vs New Zealand · Trans-Tasman Trophy"
+          "display": "AUS vs NZ"
         }
       ]
     },
@@ -1083,8 +1083,8 @@
       "match_start_utc": "2027-01-05T01:00:00+00:00",
       "match_count": 1,
       "notification": {
-        "title": "🤼 WWE Monday Night RAW",
-        "body": "Starting soon"
+        "title": "WWE Monday Night RAW – Starting Soon",
+        "body": "Live match streaming is now available.\nTap to watch live."
       },
       "matches": [
         {
@@ -1094,7 +1094,7 @@
           "team1": null,
           "team2": null,
           "hot": false,
-          "display": "🤼 WWE Monday Night RAW"
+          "display": "WWE Monday Night RAW"
         }
       ]
     }
