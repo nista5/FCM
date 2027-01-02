@@ -34,10 +34,7 @@ def match_entry(ev):
         "team1": core.team(ev, 1) if versus else None,
         "team2": core.team(ev, 2) if versus else None,
         "hot": core.is_hot(ev),
-        "display": (
-            f"{core.short_name(core.team(ev, 1))} vs {core.short_name(core.team(ev, 2))}"
-            if versus else core.league_of(ev)
-        ),
+        "display": core.line_for(ev),
     }
 
 
