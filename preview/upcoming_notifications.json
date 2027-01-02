@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:02:20+00:00",
+  "generated_at": "2027-01-02T13:03:16+00:00",
   "sync": {
     "schedule": "every 1 minutes (GitHub Actions cron)",
     "interval_minutes": 1,
@@ -15,43 +15,11 @@
     "preview_horizon_hours": 72
   },
   "summary": {
-    "upcoming_notifications": 31,
-    "upcoming_matches": 69,
+    "upcoming_notifications": 30,
+    "upcoming_matches": 67,
     "next_notification_at_local": "2027-01-02 07:29 PM"
   },
   "upcoming_notifications": [
-    {
-      "status": "sent",
-      "send_at_local": "2027-01-02 06:59 PM",
-      "match_start_local": "2027-01-02 07:00 PM",
-      "send_at_utc": "2027-01-02T12:59:00+00:00",
-      "match_start_utc": "2027-01-02T13:00:00+00:00",
-      "match_count": 2,
-      "notification": {
-        "title": "⏰ 2 matches starting soon",
-        "body": "RV vs ATM\nEIB vs RSB\nTap to watch live."
-      },
-      "matches": [
-        {
-          "id": "evt_f33f9a855cdc",
-          "sport": "Football",
-          "league": "LaLiga",
-          "team1": "Rayo Vallecano",
-          "team2": "Atlético Madrid",
-          "hot": false,
-          "display": "⚽ RV vs ATM · LaLiga"
-        },
-        {
-          "id": "evt_bb300e08c902",
-          "sport": "Football",
-          "league": "LaLiga 2",
-          "team1": "Eibar",
-          "team2": "Real Sociedad B",
-          "hot": false,
-          "display": "⚽ EIB vs RSB · LaLiga 2"
-        }
-      ]
-    },
     {
       "status": "scheduled",
       "send_at_local": "2027-01-02 07:29 PM",
