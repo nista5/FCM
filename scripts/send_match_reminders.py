@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Sends ONE FCM notification per kick-off time, LEAD_SECONDS before matches start.
-All matches starting at the same minute are grouped.
+Sends ONE FCM notification per kick-off time, LEAD_SECONDS (default 60s)
+before the matches start. All matches starting at the same minute are grouped.
 
-Adapted for the API: https://event-master-cg4.pages.dev/master_sports.json
+Adapted for API: https://event-master-cg4.pages.dev/master_sports.json
   - top-level key: "matches"
   - start time:    eventInfo.startTime = "DD/MM/YYYY HH:MM:SS AM/PM" (Bangladesh time)
   - teams:         eventInfo.teamA / eventInfo.teamB
@@ -26,6 +26,7 @@ import requests
 
 # ----------------------------------------------------------------- config ---
 def env(name, default=""):
+    """Env var that treats an EMPTY value (e.g. an unset GitHub secret) as missing."""
     val = (os.environ.get(name) or "").strip()
     return val if val else default
 
@@ -36,7 +37,7 @@ EVENTS_URL = env(
 )
 TOPIC = env("FCM_TOPIC", "match_alerts")
 CHANNEL_ID = env("ANDROID_CHANNEL_ID", "match_alerts")
-SOURCE_UTC_OFFSET = float(env("SOURCE_UTC_OFFSET_HOURS", "6"))
+SOURCE_UTC_OFFSET = float(env("SOURCE_UTC_OFFSET_HOURS", "6"))  # Bangladesh time
 LEAD_SECONDS = int(env("LEAD_SECONDS", "60"))
 LOOKAHEAD_SECONDS = int(env("LOOKAHEAD_SECONDS", "90"))
 GRACE_SECONDS = int(env("GRACE_SECONDS", "300"))
@@ -66,6 +67,7 @@ def log(msg):
 
 
 def utcnow():
+    """Current UTC time. FAKE_NOW (ISO string) is only for local testing."""
     fake = env("FAKE_NOW")
     if fake:
         return datetime.fromisoformat(fake.replace("Z", "+00:00")).astimezone(timezone.utc)
@@ -74,6 +76,7 @@ def utcnow():
 
 # ------------------------------------------------------------ events.json ---
 def load_events():
+    """Download events.json (with retries + cache-busting) and return a list of dicts."""
     last_exc = None
     data = None
     if EVENTS_FILE:
@@ -177,9 +180,9 @@ _TIME_FORMATS = ("%I:%M:%S %p", "%I:%M %p", "%I:%M%p", "%H:%M:%S", "%H:%M")
 
 
 def parse_start(ev):
+    """'02/01/2027 05:30:00 PM' (Bangladesh time) -> aware UTC datetime."""
     info = ev.get("eventInfo") or {}
 
-    # নতুন API: eventInfo.startTime = "02/01/2027 05:30:00 PM"
     st = str(info.get("startTime") or "").strip()
     st = st.replace("\u202f", " ").replace("\xa0", " ")
     st = re.sub(r"\s+", " ", st).strip().upper()
@@ -192,7 +195,7 @@ def parse_start(ev):
                     continue
                 return (local - timedelta(hours=SOURCE_UTC_OFFSET)).replace(tzinfo=timezone.utc)
 
-    # পুরনো ফরম্যাট fallback
+    # Fallback for old format
     d = str(ev.get("date") or ev.get("matchDate") or "").strip()
     t = str(ev.get("time") or ev.get("matchTime") or "").replace("\u202f", " ").replace("\xa0", " ")
     t = re.sub(r"\s+", " ", t).strip().upper()
@@ -357,6 +360,8 @@ def send_fcm(title, body, evs, start, seconds_left, batch=0):
         notification=messaging.Notification(title=title, body=body),
         data={
             "type": "match_reminder",
+            "title": title,
+            "body": body,
             "start_time_utc": start.isoformat(),
             "match_count": str(len(evs)),
             "match_ids": ",".join(ids),
@@ -394,7 +399,7 @@ def send_test():
     kwargs = dict(
         topic=TOPIC,
         notification=messaging.Notification(title=title, body=body),
-        data={"type": "test"},
+        data={"type": "test", "title": title, "body": body},
         android=messaging.AndroidConfig(
             priority="high",
             notification=messaging.AndroidNotification(channel_id=CHANNEL_ID, sound="default"),
