@@ -4,12 +4,6 @@ Sends ONE FCM notification per kick-off time, LEAD_SECONDS (default 60s)
 before the matches start. All matches starting at the same minute are grouped.
 
 Adapted for API: https://event-master-cg4.pages.dev/master_sports.json
-  - top-level key: "matches"
-  - start time:    eventInfo.startTime = "DD/MM/YYYY HH:MM:SS AM/PM" (Bangladesh time)
-  - teams:         eventInfo.teamA / eventInfo.teamB
-  - league:        eventInfo.eventName
-  - sport:         Category
-  - status:        LIVE / UPCOMING / ENDED
 """
 import base64
 import json
@@ -26,7 +20,6 @@ import requests
 
 # ----------------------------------------------------------------- config ---
 def env(name, default=""):
-    """Env var that treats an EMPTY value (e.g. an unset GitHub secret) as missing."""
     val = (os.environ.get(name) or "").strip()
     return val if val else default
 
@@ -37,7 +30,7 @@ EVENTS_URL = env(
 )
 TOPIC = env("FCM_TOPIC", "match_alerts")
 CHANNEL_ID = env("ANDROID_CHANNEL_ID", "match_alerts")
-SOURCE_UTC_OFFSET = float(env("SOURCE_UTC_OFFSET_HOURS", "6"))  # Bangladesh time
+SOURCE_UTC_OFFSET = float(env("SOURCE_UTC_OFFSET_HOURS", "6"))
 LEAD_SECONDS = int(env("LEAD_SECONDS", "60"))
 LOOKAHEAD_SECONDS = int(env("LOOKAHEAD_SECONDS", "90"))
 GRACE_SECONDS = int(env("GRACE_SECONDS", "300"))
@@ -67,7 +60,6 @@ def log(msg):
 
 
 def utcnow():
-    """Current UTC time. FAKE_NOW (ISO string) is only for local testing."""
     fake = env("FAKE_NOW")
     if fake:
         return datetime.fromisoformat(fake.replace("Z", "+00:00")).astimezone(timezone.utc)
@@ -76,7 +68,6 @@ def utcnow():
 
 # ------------------------------------------------------------ events.json ---
 def load_events():
-    """Download events.json (with retries + cache-busting) and return a list of dicts."""
     last_exc = None
     data = None
     if EVENTS_FILE:
@@ -180,7 +171,6 @@ _TIME_FORMATS = ("%I:%M:%S %p", "%I:%M %p", "%I:%M%p", "%H:%M:%S", "%H:%M")
 
 
 def parse_start(ev):
-    """'02/01/2027 05:30:00 PM' (Bangladesh time) -> aware UTC datetime."""
     info = ev.get("eventInfo") or {}
 
     st = str(info.get("startTime") or "").strip()
@@ -195,7 +185,6 @@ def parse_start(ev):
                     continue
                 return (local - timedelta(hours=SOURCE_UTC_OFFSET)).replace(tzinfo=timezone.utc)
 
-    # Fallback for old format
     d = str(ev.get("date") or ev.get("matchDate") or "").strip()
     t = str(ev.get("time") or ev.get("matchTime") or "").replace("\u202f", " ").replace("\xa0", " ")
     t = re.sub(r"\s+", " ", t).strip().upper()
@@ -266,7 +255,6 @@ def sort_key(ev):
 
 
 def short_name(name):
-    """Creates short 3-letter team code e.g. 'Sydney Thunder' -> 'SYD' or 'Renegades' -> 'REN'."""
     name = name.strip()
     if not name:
         return ""
@@ -275,8 +263,14 @@ def short_name(name):
     words = re.findall(r"[A-Za-z0-9]+", name)
     if len(words) >= 2:
         return "".join(w[0].upper() for w in words[:3])
-    # Single word: first 3 letters if common, otherwise first 3
     return name[:3].upper()
+
+
+def line_for(ev):
+    icon = "🔥" if is_hot(ev) else emoji_of(ev)
+    if is_versus(ev):
+        return f"{icon} {short_name(team(ev, 1))} vs {short_name(team(ev, 2))} · {league_of(ev)}"
+    return f"{icon} {league_of(ev)}"
 
 
 # ---------------------------------------------------------------- message ---
@@ -284,7 +278,6 @@ def build_text(evs, seconds_left):
     evs = sorted(evs, key=sort_key)
     n = len(evs)
 
-    # ম্যাচ শুরুর অবস্থা অনুযায়ী "Live Now" / "Starting Soon"
     if seconds_left <= 0:
         status = "Live Now"
     elif seconds_left <= 45:
@@ -292,33 +285,29 @@ def build_text(evs, seconds_left):
     else:
         status = "Starting Soon"
 
-    # ১টি ম্যাচ
     if n == 1:
         ev = evs[0]
         t1, t2 = team(ev, 1), team(ev, 2)
         league = league_of(ev)
 
         if is_versus(ev):
-            # টিমের নামের সংক্ষিপ্ত ৩ অক্ষরের রূপ
             s1 = short_name(t1)
             s2 = short_name(t2)
             title = f"{s1} vs {s2} – {status}"
             body = f"{league} live match streaming is now available.\nTap to watch live."
         else:
-            # টুর্নামেন্ট/ইভেন্ট (teamA == teamB)
             title = f"{league} – {status}"
             body = "Live match streaming is now available.\nTap to watch live."
 
         return title, body
 
-    # একাধিক ম্যাচ একই সময়ে
     if seconds_left <= 0:
         title = f"🔴 {n} matches are live now"
     else:
         title = f"⏰ {n} matches starting soon"
 
     lines = []
-    for e in evs[:3]:  # প্রথম ৩টি ম্যাচের নাম
+    for e in evs[:3]:
         if is_versus(e):
             lines.append(f"{short_name(team(e, 1))} vs {short_name(team(e, 2))}")
         else:
@@ -380,7 +369,7 @@ def send_fcm(title, body, evs, start, seconds_left, batch=0):
             "type": "match_reminder",
             "title": title,
             "body": body,
-            "open_destination": "live",  # অ্যাপে ক্লিক করলে "live" ডেস্টিনেশনে যাবে
+            "open_destination": "live",
             "start_time_utc": start.isoformat(),
             "match_count": str(len(evs)),
             "match_ids": ",".join(ids),
