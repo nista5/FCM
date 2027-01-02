@@ -265,51 +265,69 @@ def sort_key(ev):
     return (not is_hot(ev), league_of(ev), team(ev, 1))
 
 
+def short_name(name):
+    """Creates short 3-letter team code e.g. 'Sydney Thunder' -> 'SYD' or 'Renegades' -> 'REN'."""
+    name = name.strip()
+    if not name:
+        return ""
+    if len(name) <= 3:
+        return name.upper()
+    words = re.findall(r"[A-Za-z0-9]+", name)
+    if len(words) >= 2:
+        return "".join(w[0].upper() for w in words[:3])
+    # Single word: first 3 letters if common, otherwise first 3
+    return name[:3].upper()
+
+
 # ---------------------------------------------------------------- message ---
-def lead_phrase(seconds_left):
-    if seconds_left <= -300:
-        return "already live"
-    if seconds_left <= 0:
-        return "just kicked off"
-    if seconds_left <= 45:
-        return "starting now"
-    return "starting soon"
-
-
-def line_for(ev):
-    icon = "🔥" if is_hot(ev) else emoji_of(ev)
-    if is_versus(ev):
-        return f"{icon} {team(ev, 1)} vs {team(ev, 2)} · {league_of(ev)}"
-    return f"{icon} {league_of(ev)}"
-
-
 def build_text(evs, seconds_left):
-    phrase = lead_phrase(seconds_left)
     evs = sorted(evs, key=sort_key)
     n = len(evs)
 
+    # ম্যাচ শুরুর অবস্থা অনুযায়ী "Live Now" / "Starting Soon"
+    if seconds_left <= 0:
+        status = "Live Now"
+    elif seconds_left <= 45:
+        status = "Starting Now"
+    else:
+        status = "Starting Soon"
+
+    # ১টি ম্যাচ
     if n == 1:
         ev = evs[0]
-        icon = "🔥" if is_hot(ev) else emoji_of(ev)
+        t1, t2 = team(ev, 1), team(ev, 2)
+        league = league_of(ev)
+
         if is_versus(ev):
-            title = f"{icon} {team(ev, 1)} vs {team(ev, 2)}"
-            body = f"{league_of(ev)} · {phrase.capitalize()}"
+            # টিমের নামের সংক্ষিপ্ত ৩ অক্ষরের রূপ
+            s1 = short_name(t1)
+            s2 = short_name(t2)
+            title = f"{s1} vs {s2} – {status}"
+            body = f"{league} live match streaming is now available.\nTap to watch live."
         else:
-            title = f"{icon} {league_of(ev)}"
-            body = phrase.capitalize()
+            # টুর্নামেন্ট/ইভেন্ট (teamA == teamB)
+            title = f"{league} – {status}"
+            body = "Live match streaming is now available.\nTap to watch live."
+
         return title, body
 
-    if seconds_left <= -300:
+    # একাধিক ম্যাচ একই সময়ে
+    if seconds_left <= 0:
         title = f"🔴 {n} matches are live now"
-    elif seconds_left <= 0:
-        title = f"🔴 {n} matches just kicked off"
     else:
         title = f"⏰ {n} matches starting soon"
-    lines = [line_for(e) for e in evs[:MAX_LINES]]
-    if n > MAX_LINES:
-        extra = n - MAX_LINES
-        lines.append(f"+ {extra} more match{'es' if extra > 1 else ''} in the app")
-    return title, "\n".join(lines)
+
+    lines = []
+    for e in evs[:3]:  # প্রথম ৩টি ম্যাচের নাম
+        if is_versus(e):
+            lines.append(f"{short_name(team(e, 1))} vs {short_name(team(e, 2))}")
+        else:
+            lines.append(league_of(e))
+    if n > 3:
+        lines.append(f"+{n - 3} more matches")
+
+    body = "\n".join(lines) + "\nTap to watch live."
+    return title, body
 
 
 # -------------------------------------------------------------------- FCM ---
@@ -362,6 +380,7 @@ def send_fcm(title, body, evs, start, seconds_left, batch=0):
             "type": "match_reminder",
             "title": title,
             "body": body,
+            "open_destination": "live",  # অ্যাপে ক্লিক করলে "live" ডেস্টিনেশনে যাবে
             "start_time_utc": start.isoformat(),
             "match_count": str(len(evs)),
             "match_ids": ",".join(ids),
@@ -395,11 +414,17 @@ def send_fcm(title, body, evs, start, seconds_left, batch=0):
 def send_test():
     from firebase_admin import messaging
 
-    title, body = "✅ FCM test", "GitHub Action → Firebase → your phone works."
+    title = "REN vs SIX – Live Now"
+    body = "Big Bash League live match streaming is now available.\nTap to watch live."
     kwargs = dict(
         topic=TOPIC,
         notification=messaging.Notification(title=title, body=body),
-        data={"type": "test", "title": title, "body": body},
+        data={
+            "type": "test",
+            "title": title,
+            "body": body,
+            "open_destination": "live",
+        },
         android=messaging.AndroidConfig(
             priority="high",
             notification=messaging.AndroidNotification(channel_id=CHANNEL_ID, sound="default"),
