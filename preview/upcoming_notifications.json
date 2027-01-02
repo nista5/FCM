@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:35:19+00:00",
+  "generated_at": "2027-01-02T09:38:18+00:00",
   "sync": {
     "schedule": "every 5 minutes (GitHub Actions cron)",
     "interval_minutes": 5,
@@ -39,7 +39,7 @@
           "team1": "Cagliari",
           "team2": "Genoa",
           "hot": false,
-          "display": "CAG vs GEN"
+          "display": "⚽ CAG vs GEN · Serie A"
         }
       ]
     },
@@ -62,7 +62,7 @@
           "team1": "Brighton & Hove Albion",
           "team2": "Manchester United",
           "hot": false,
-          "display": "BHA vs MU"
+          "display": "⚽ BHA vs MU · Premier League"
         }
       ]
     },
@@ -85,7 +85,7 @@
           "team1": "Rayo Vallecano",
           "team2": "Atlético Madrid",
           "hot": false,
-          "display": "RV vs ATM"
+          "display": "⚽ RV vs ATM · LaLiga"
         },
         {
           "id": "evt_bb300e08c902",
@@ -94,7 +94,7 @@
           "team1": "Eibar",
           "team2": "Real Sociedad B",
           "hot": false,
-          "display": "EIB vs RSB"
+          "display": "⚽ EIB vs RSB · LaLiga 2"
         }
       ]
     },
@@ -117,7 +117,7 @@
           "team1": "Al Faisaly",
           "team2": "Al-Riyadh",
           "hot": false,
-          "display": "AF vs AR"
+          "display": "⚽ AF vs AR · Saudi Pro League"
         }
       ]
     },
@@ -140,7 +140,7 @@
           "team1": "Fiorentina",
           "team2": "Lazio",
           "hot": false,
-          "display": "FIO vs LAZ"
+          "display": "⚽ FIO vs LAZ · Serie A"
         },
         {
           "id": "evt_44599cef03af",
@@ -149,7 +149,7 @@
           "team1": "Torino",
           "team2": "Venezia",
           "hot": false,
-          "display": "TOR vs VEN"
+          "display": "⚽ TOR vs VEN · Serie A"
         }
       ]
     },
@@ -172,7 +172,7 @@
           "team1": "Diriyah",
           "team2": "Al-Shabab",
           "hot": false,
-          "display": "DIR vs AS"
+          "display": "⚽ DIR vs AS · Saudi Pro League"
         }
       ]
     },
@@ -195,7 +195,7 @@
           "team1": "Arsenal",
           "team2": "Ipswich Town",
           "hot": false,
-          "display": "ARS vs IT"
+          "display": "⚽ ARS vs IT · Premier League"
         },
         {
           "id": "evt_453d2cdb94e6",
@@ -204,7 +204,7 @@
           "team1": "Brentford",
           "team2": "Crystal Palace",
           "hot": false,
-          "display": "BRE vs CP"
+          "display": "⚽ BRE vs CP · Premier League"
         },
         {
           "id": "evt_bfd7d850ceb3",
@@ -213,7 +213,7 @@
           "team1": "Liverpool FC",
           "team2": "Coventry City",
           "hot": false,
-          "display": "LF vs CC"
+          "display": "⚽ LF vs CC · Premier League"
         },
         {
           "id": "evt_dd07f3da0196",
@@ -222,7 +222,7 @@
           "team1": "Nottingham Forest",
           "team2": "Fulham",
           "hot": false,
-          "display": "NF vs FUL"
+          "display": "⚽ NF vs FUL · Premier League"
         },
         {
           "id": "evt_9b5b894c5ffb",
@@ -231,7 +231,7 @@
           "team1": "Sunderland",
           "team2": "Hull City",
           "hot": false,
-          "display": "SUN vs HC"
+          "display": "⚽ SUN vs HC · Premier League"
         }
       ]
     },
@@ -254,7 +254,7 @@
           "team1": "Levante UD",
           "team2": "Valencia",
           "hot": false,
-          "display": "LU vs VAL"
+          "display": "⚽ LU vs VAL · LaLiga"
         },
         {
           "id": "evt_2c7858487130",
@@ -263,7 +263,7 @@
           "team1": "Girona FC",
           "team2": "CE Sabadell",
           "hot": false,
-          "display": "GF vs CS"
+          "display": "⚽ GF vs CS · LaLiga 2"
         }
       ]
     },
@@ -286,7 +286,7 @@
           "team1": "Stade Brestois",
           "team2": "Olympique de Marseille",
           "hot": false,
-          "display": "SB vs ODM"
+          "display": "⚽ SB vs ODM · Ligue 1"
         },
         {
           "id": "evt_8fa601fecc1c",
@@ -295,7 +295,7 @@
           "team1": "Norway U20",
           "team2": "Germany U20",
           "hot": false,
-          "display": "NU vs GU"
+          "display": "🏒 NU vs GU · World Junior Ice Hockey Championships"
         }
       ]
     },
@@ -318,7 +318,7 @@
           "team1": "Al-Qadsiah",
           "team2": "Al-Khaleej",
           "hot": false,
-          "display": "AQ vs AK"
+          "display": "⚽ AQ vs AK · Saudi Pro League"
         }
       ]
     },
@@ -341,7 +341,7 @@
           "team1": "Wisconsin Badgers",
           "team2": "Oklahoma Sooners",
           "hot": false,
-          "display": "WB vs OS"
+          "display": "🏈 WB vs OS · NCAA Division FBS"
         },
         {
           "id": "evt_22fee09d6c02",
@@ -350,7 +350,7 @@
           "team1": "AS Roma",
           "team2": "Frosinone",
           "hot": false,
-          "display": "AR vs FRO"
+          "display": "⚽ AR vs FRO · Serie A"
         }
       ]
     },
@@ -373,7 +373,7 @@
           "team1": "Real Sociedad",
           "team2": "Osasuna",
           "hot": false,
-          "display": "RS vs OSA"
+          "display": "⚽ RS vs OSA · LaLiga"
         },
         {
           "id": "evt_63abef43e817",
@@ -382,7 +382,7 @@
           "team1": "Real Valladolid",
           "team2": "Burgos Club de Fútbol",
           "hot": false,
-          "display": "RV vs BCD"
+          "display": "⚽ RV vs BCD · LaLiga 2"
         },
         {
           "id": "evt_9542774f5622",
@@ -391,7 +391,7 @@
           "team1": "Bournemouth",
           "team2": "Aston Villa",
           "hot": false,
-          "display": "BOU vs AV"
+          "display": "⚽ BOU vs AV · Premier League"
         }
       ]
     },
@@ -414,7 +414,7 @@
           "team1": "Charlotte Hornets",
           "team2": "Cleveland Cavaliers",
           "hot": false,
-          "display": "CH vs CC"
+          "display": "🏀 CH vs CC · NBA"
         },
         {
           "id": "evt_d563a5f9d0b5",
@@ -423,7 +423,7 @@
           "team1": "Florida Panthers",
           "team2": "Montréal Canadiens",
           "hot": false,
-          "display": "FP vs MAC"
+          "display": "🏒 FP vs MAC · NHL"
         },
         {
           "id": "evt_184e92cb80b4",
@@ -432,7 +432,7 @@
           "team1": "Finland U20",
           "team2": "Switzerland U20",
           "hot": false,
-          "display": "FU vs SU"
+          "display": "🏒 FU vs SU · World Junior Ice Hockey Championships"
         }
       ]
     },
@@ -455,7 +455,7 @@
           "team1": "Monza",
           "team2": "AC Milan",
           "hot": false,
-          "display": "MON vs AM"
+          "display": "⚽ MON vs AM · Serie A"
         }
       ]
     },
@@ -478,7 +478,7 @@
           "team1": "Espanyol",
           "team2": "FC Barcelona",
           "hot": false,
-          "display": "ESP vs FB"
+          "display": "⚽ ESP vs FB · LaLiga"
         },
         {
           "id": "evt_53b71984d29d",
@@ -487,7 +487,7 @@
           "team1": "Granada",
           "team2": "Almería",
           "hot": false,
-          "display": "GRA vs AA"
+          "display": "⚽ GRA vs AA · LaLiga 2"
         },
         {
           "id": "evt_78c0105305a0",
@@ -496,7 +496,7 @@
           "team1": "AS Monaco",
           "team2": "OGC Nice",
           "hot": false,
-          "display": "AM vs ON"
+          "display": "⚽ AM vs ON · Ligue 1"
         },
         {
           "id": "evt_af440abe2312",
@@ -505,7 +505,7 @@
           "team1": "Toulouse",
           "team2": "Angers",
           "hot": false,
-          "display": "TOU vs ANG"
+          "display": "⚽ TOU vs ANG · Ligue 1"
         },
         {
           "id": "evt_868bee7e604d",
@@ -514,7 +514,7 @@
           "team1": "Troyes",
           "team2": "Stade Rennais",
           "hot": false,
-          "display": "TRO vs SR"
+          "display": "⚽ TRO vs SR · Ligue 1"
         }
       ]
     },
@@ -537,7 +537,7 @@
           "team1": "Sporting CP",
           "team2": "Santa Clara",
           "hot": false,
-          "display": "SC vs SC"
+          "display": "⚽ SC vs SC · Liga Portugal Betclic"
         },
         {
           "id": "evt_e290b774a82f",
@@ -546,7 +546,7 @@
           "team1": "Detroit Red Wings",
           "team2": "Edmonton Oilers",
           "hot": false,
-          "display": "DRW vs EO"
+          "display": "🏒 DRW vs EO · NHL"
         },
         {
           "id": "evt_270ae4a0d511",
@@ -555,7 +555,7 @@
           "team1": "Czechia U20",
           "team2": "Sweden U20",
           "hot": false,
-          "display": "CU vs SU"
+          "display": "🏒 CU vs SU · World Junior Ice Hockey Championships"
         }
       ]
     },
@@ -578,7 +578,7 @@
           "team1": "Louisiana Tech Bulldogs",
           "team2": "Memphis Tigers",
           "hot": false,
-          "display": "LTB vs MT"
+          "display": "🏈 LTB vs MT · NCAA Division FBS"
         }
       ]
     },
@@ -601,7 +601,7 @@
           "team1": "North Dakota State Bison",
           "team2": "Ohio Bobcats",
           "hot": false,
-          "display": "NDS vs OB"
+          "display": "🏈 NDS vs OB · NCAA Division FBS"
         },
         {
           "id": "evt_3108772c1335",
@@ -610,7 +610,7 @@
           "team1": "Jacksonville Jaguars",
           "team2": "Washington Commanders",
           "hot": false,
-          "display": "JJ vs WC"
+          "display": "🏈 JJ vs WC · NFL"
         }
       ]
     },
@@ -633,7 +633,7 @@
           "team1": "Denver Nuggets",
           "team2": "New York Knicks",
           "hot": false,
-          "display": "DN vs NYK"
+          "display": "🏀 DN vs NYK · NBA"
         }
       ]
     },
@@ -656,7 +656,7 @@
           "team1": "USA U20",
           "team2": "Latvia U20",
           "hot": false,
-          "display": "UU vs LU"
+          "display": "🏒 UU vs LU · World Junior Ice Hockey Championships"
         }
       ]
     },
@@ -679,7 +679,7 @@
           "team1": "Indiana Pacers",
           "team2": "Minnesota Timberwolves",
           "hot": false,
-          "display": "IP vs MT"
+          "display": "🏀 IP vs MT · NBA"
         },
         {
           "id": "evt_f440eb52ca71",
@@ -688,7 +688,7 @@
           "team1": "New Orleans Pelicans",
           "team2": "Miami Heat",
           "hot": false,
-          "display": "NOP vs MH"
+          "display": "🏀 NOP vs MH · NBA"
         },
         {
           "id": "evt_7fbf5069ea8e",
@@ -697,7 +697,7 @@
           "team1": "Carolina Hurricanes",
           "team2": "Nashville Predators",
           "hot": false,
-          "display": "CH vs NP"
+          "display": "🏒 CH vs NP · NHL"
         },
         {
           "id": "evt_eda740e0206e",
@@ -706,7 +706,7 @@
           "team1": "Columbus Blue Jackets",
           "team2": "Boston Bruins",
           "hot": false,
-          "display": "CBJ vs BB"
+          "display": "🏒 CBJ vs BB · NHL"
         },
         {
           "id": "evt_390e427d3643",
@@ -715,7 +715,7 @@
           "team1": "Minnesota Wild",
           "team2": "St. Louis Blues",
           "hot": false,
-          "display": "MW vs SLB"
+          "display": "🏒 MW vs SLB · NHL"
         },
         {
           "id": "evt_53f36dfcd55c",
@@ -724,7 +724,7 @@
           "team1": "San Jose Sharks",
           "team2": "Toronto Maple Leafs",
           "hot": false,
-          "display": "SJS vs TML"
+          "display": "🏒 SJS vs TML · NHL"
         },
         {
           "id": "evt_1ab001708e84",
@@ -733,7 +733,7 @@
           "team1": "Tampa Bay Lightning",
           "team2": "Buffalo Sabres",
           "hot": false,
-          "display": "TBL vs BS"
+          "display": "🏒 TBL vs BS · NHL"
         },
         {
           "id": "evt_7ba7d3697bf8",
@@ -742,7 +742,7 @@
           "team1": "Washington Capitals",
           "team2": "Ottawa Senators",
           "hot": false,
-          "display": "WC vs OS"
+          "display": "🏒 WC vs OS · NHL"
         },
         {
           "id": "evt_c0424738a54b",
@@ -751,7 +751,7 @@
           "team1": "Winnipeg Jets",
           "team2": "Calgary Flames",
           "hot": false,
-          "display": "WJ vs CF"
+          "display": "🏒 WJ vs CF · NHL"
         }
       ]
     },
@@ -774,7 +774,7 @@
           "team1": "Atlanta Hawks",
           "team2": "Dallas Mavericks",
           "hot": false,
-          "display": "AH vs DM"
+          "display": "🏀 AH vs DM · NBA"
         }
       ]
     },
@@ -797,7 +797,7 @@
           "team1": "LSU Tigers",
           "team2": "Iowa State Cyclones",
           "hot": false,
-          "display": "LT vs ISC"
+          "display": "🏈 LT vs ISC · NCAA Division FBS"
         }
       ]
     },
@@ -820,7 +820,7 @@
           "team1": null,
           "team2": null,
           "hot": false,
-          "display": "AEW COLLISION"
+          "display": "🤼 AEW COLLISION"
         },
         {
           "id": "evt_cb4314aabd8d",
@@ -829,7 +829,7 @@
           "team1": "Chicago Bulls",
           "team2": "Los Angeles Lakers",
           "hot": false,
-          "display": "CB vs LAL"
+          "display": "🏀 CB vs LAL · NBA"
         },
         {
           "id": "evt_b8ced85fe96f",
@@ -838,7 +838,7 @@
           "team1": "Oklahoma City Thunder",
           "team2": "Utah Jazz",
           "hot": false,
-          "display": "OCT vs UJ"
+          "display": "🏀 OCT vs UJ · NBA"
         },
         {
           "id": "evt_eca0d04f0491",
@@ -847,7 +847,7 @@
           "team1": "Los Angeles Chargers",
           "team2": "Kansas City Chiefs",
           "hot": false,
-          "display": "LAC vs KCC"
+          "display": "🏈 LAC vs KCC · NFL"
         },
         {
           "id": "evt_9885e34aa3e6",
@@ -856,7 +856,7 @@
           "team1": "Dallas Stars",
           "team2": "Chicago Blackhawks",
           "hot": false,
-          "display": "DS vs CB"
+          "display": "🏒 DS vs CB · NHL"
         }
       ]
     },
@@ -879,7 +879,7 @@
           "team1": "Golden State Warriors",
           "team2": "Brooklyn Nets",
           "hot": false,
-          "display": "GSW vs BN"
+          "display": "🏀 GSW vs BN · NBA"
         },
         {
           "id": "evt_7c3c5ea596a3",
@@ -888,7 +888,7 @@
           "team1": "Canada U20",
           "team2": "Slovakia U20",
           "hot": false,
-          "display": "CU vs SU"
+          "display": "🏒 CU vs SU · World Junior Ice Hockey Championships"
         }
       ]
     },
@@ -911,7 +911,7 @@
           "team1": "Phoenix Suns",
           "team2": "Sacramento Kings",
           "hot": false,
-          "display": "PS vs SK"
+          "display": "🏀 PS vs SK · NBA"
         },
         {
           "id": "evt_12991755bab6",
@@ -920,7 +920,7 @@
           "team1": "Los Angeles Kings",
           "team2": "New Jersey Devils",
           "hot": false,
-          "display": "LAK vs NJD"
+          "display": "🏒 LAK vs NJD · NHL"
         }
       ]
     },
@@ -943,7 +943,7 @@
           "team1": "Portland Trail Blazers",
           "team2": "Boston Celtics",
           "hot": false,
-          "display": "PTB vs BC"
+          "display": "🏀 PTB vs BC · NBA"
         },
         {
           "id": "evt_4209d1883354",
@@ -952,7 +952,7 @@
           "team1": "Seattle Kraken",
           "team2": "New York Islanders",
           "hot": false,
-          "display": "SK vs NYI"
+          "display": "🏒 SK vs NYI · NHL"
         },
         {
           "id": "evt_31259dd8ecbd",
@@ -961,7 +961,7 @@
           "team1": "Utah Mammoth",
           "team2": "Vancouver Canucks",
           "hot": false,
-          "display": "UM vs VC"
+          "display": "🏒 UM vs VC · NHL"
         },
         {
           "id": "evt_0b5a50f36072",
@@ -970,7 +970,7 @@
           "team1": "Vegas Golden Knights",
           "team2": "Colorado Avalanche",
           "hot": false,
-          "display": "VGK vs CA"
+          "display": "🏒 VGK vs CA · NHL"
         }
       ]
     },
@@ -993,7 +993,7 @@
           "team1": null,
           "team2": null,
           "hot": false,
-          "display": "D3 Trophy T20 2026"
+          "display": "🏏 D3 Trophy T20 2026"
         }
       ]
     },
@@ -1016,7 +1016,7 @@
           "team1": "South Africa",
           "team2": "England",
           "hot": false,
-          "display": "SA vs ENG"
+          "display": "🏏 SA vs ENG · Basil D'Oliveira Trophy"
         },
         {
           "id": "evt_e711e4fd83fa",
@@ -1025,7 +1025,7 @@
           "team1": "India",
           "team2": "Zimbabwe",
           "hot": false,
-          "display": "IND vs ZIM"
+          "display": "🏏 IND vs ZIM · One Day International"
         }
       ]
     },
@@ -1048,7 +1048,7 @@
           "team1": "Inter",
           "team2": "Sassuolo",
           "hot": false,
-          "display": "INT vs SAS"
+          "display": "⚽ INT vs SAS · Serie A"
         }
       ]
     },
@@ -1071,7 +1071,7 @@
           "team1": "Australia",
           "team2": "New Zealand",
           "hot": false,
-          "display": "AUS vs NZ"
+          "display": "🏏 AUS vs NZ · Trans-Tasman Trophy"
         }
       ]
     },
@@ -1094,7 +1094,7 @@
           "team1": null,
           "team2": null,
           "hot": false,
-          "display": "WWE Monday Night RAW"
+          "display": "🤼 WWE Monday Night RAW"
         }
       ]
     }
