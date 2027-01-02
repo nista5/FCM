@@ -13,8 +13,8 @@ import send_match_reminders as core
 PREVIEW_PATH = Path(os.environ.get("PREVIEW_PATH", "preview/upcoming_notifications.json"))
 HORIZON_HOURS = int(os.environ.get("PREVIEW_HOURS", "72"))
 MAX_GROUPS = int(os.environ.get("PREVIEW_MAX_GROUPS", "100"))
-HEARTBEAT_MIN = int(os.environ.get("PREVIEW_HEARTBEAT_MINUTES", "60"))
-SYNC_INTERVAL_MIN = int(os.environ.get("SYNC_INTERVAL_MINUTES", "5"))
+HEARTBEAT_MIN = int(os.environ.get("PREVIEW_HEARTBEAT_MINUTES", "1"))
+SYNC_INTERVAL_MIN = int(os.environ.get("SYNC_INTERVAL_MINUTES", "1"))
 
 LOCAL_TZ = timezone(timedelta(hours=core.SOURCE_UTC_OFFSET))
 TZ_LABEL = f"UTC{core.SOURCE_UTC_OFFSET:+g} (Bangladesh time)" if core.SOURCE_UTC_OFFSET == 6 \
